@@ -1,5 +1,5 @@
 {% set name = "eip712" %}
-{% set version = "0.3.3" %}
+{% set version = "0.3.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/ApeWorX/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 0d271c0ae1f518b9fdcc0d53f65a30a7ba52832b9375e92948abd7403c498f88
+  sha256: 659839bbbc91a80ee4dc7777c34c1fad784c49c53da02147655f83e908e620dd
 
 build:
   noarch: python
